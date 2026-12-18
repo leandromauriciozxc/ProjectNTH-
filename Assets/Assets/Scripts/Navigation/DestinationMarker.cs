@@ -169,7 +169,7 @@ namespace ProjectNTH.Navigation
             text.font = TMP_Settings.defaultFontAsset;
             text.fontSize = fontSize;
             text.alignment = TextAlignmentOptions.Center;
-            text.enableWordWrapping = false;
+            text.textWrappingMode = TextWrappingModes.NoWrap;
             text.overflowMode = TextOverflowModes.Ellipsis;
             text.richText = false;
             text.raycastTarget = false;

@@ -8,19 +8,19 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: free_london_skyscraper 4
-  m_Shader: {fileID: -6465566751694194690, guid: c18c97ae1ce021b4980c5d19a54f0d3c,
-    type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: c18c97ae1ce021b4980c5d19a54f0d3c, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
+  - _CLEARCOAT
   - _RECEIVE_SHADOWS_OFF
   - _SPECULAR_SETUP
   - _SURFACE_TYPE_TRANSPARENT
   m_InvalidKeywords:
-  - _CLEARCOAT
   - _DISABLE_SSR_TRANSPARENT
+  - _EMISSION
   - _ENABLE_FOG_ON_TRANSPARENT
-  m_LightmapFlags: 2
+  m_LightmapFlags: 10
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 1
   m_CustomRenderQueue: 3000
@@ -44,8 +44,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - baseColorTexture:
-        m_Texture: {fileID: 2196976252659566403, guid: 9b1c9ff2f94df7045ad91621c49e2e35,
-          type: 3}
+        m_Texture: {fileID: 2196976252659566403, guid: 9b1c9ff2f94df7045ad91621c49e2e35, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - clearcoatRoughnessTexture:
@@ -61,8 +60,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - metallicRoughnessTexture:
-        m_Texture: {fileID: 5113559438986547135, guid: 9b1c9ff2f94df7045ad91621c49e2e35,
-          type: 3}
+        m_Texture: {fileID: 5113559438986547135, guid: 9b1c9ff2f94df7045ad91621c49e2e35, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - normalTexture:
@@ -109,10 +107,14 @@ Material:
     - _CastShadows: 0
     - _Cull: 0
     - _DstBlend: 10
+    - _DstBlendAlpha: 10
     - _QueueControl: 1
     - _QueueOffset: 0
     - _ReceiveShadows: 0
+    - _ScreenSpaceReflections: 1
+    - _ScreenSpaceReflectionsContributeTransparent: 1
     - _SrcBlend: 5
+    - _SrcBlendAlpha: 1
     - _Surface: 1
     - _WorkflowMode: 0
     - _ZTest: 4
@@ -145,6 +147,7 @@ Material:
     - normalTexture_Rotation: {r: 0, g: 0, b: 0, a: 0}
     - occlusionTexture_Rotation: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!114 &2655480779455983293
 MonoBehaviour:
   m_ObjectHideFlags: 11
@@ -170,4 +173,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  version: 7
+  version: 11

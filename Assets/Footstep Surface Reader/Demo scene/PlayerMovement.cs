@@ -72,9 +72,9 @@ namespace FSR
                 new Vector3(inputDirection.x, 0f, inputDirection.y)
             );
 
-            Vector3 velocity = _rigidbody.velocity;
+            Vector3 velocity = _rigidbody.linearVelocity;
 
-            _rigidbody.velocity = new Vector3(movement.x * speed, velocity.y, movement.z * speed);
+            _rigidbody.linearVelocity = new Vector3(movement.x * speed, velocity.y, movement.z * speed);
         }
 
         private void HandleJump()
@@ -103,7 +103,7 @@ namespace FSR
         {
             stepTimer += Time.deltaTime;
 
-            Vector3 horizontalVelocity = new Vector3(_rigidbody.velocity.x, 0f, _rigidbody.velocity.z);
+            Vector3 horizontalVelocity = new Vector3(_rigidbody.linearVelocity.x, 0f, _rigidbody.linearVelocity.z);
 
             if (stepTimer > stepfrequency && horizontalVelocity.magnitude > 0.1f)
             {

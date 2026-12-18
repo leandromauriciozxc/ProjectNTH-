@@ -25,7 +25,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  version: 7
+  version: 11
 --- !u!21 &2100000
 Material:
   serializedVersion: 8
@@ -53,8 +53,7 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _BaseMap:
-        m_Texture: {fileID: -8333767756695452246, guid: f14cdb170d753624482dfaef2347d8f7,
-          type: 3}
+        m_Texture: {fileID: -8333767756695452246, guid: f14cdb170d753624482dfaef2347d8f7, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
@@ -78,8 +77,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: -8333767756695452246, guid: f14cdb170d753624482dfaef2347d8f7,
-          type: 3}
+        m_Texture: {fileID: -8333767756695452246, guid: f14cdb170d753624482dfaef2347d8f7, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
@@ -99,8 +97,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - baseColorTexture:
-        m_Texture: {fileID: -5390149515647955136, guid: f14cdb170d753624482dfaef2347d8f7,
-          type: 3}
+        m_Texture: {fileID: -5390149515647955136, guid: f14cdb170d753624482dfaef2347d8f7, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - emissiveTexture:
@@ -209,3 +206,4 @@ Material:
     - occlusionTexture_Rotation: {r: 0, g: 0, b: 0, a: 0}
     - transmissionTexture_Rotation: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1

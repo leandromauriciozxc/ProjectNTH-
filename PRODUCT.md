@@ -4,7 +4,7 @@
 
 ## Platform
 
-Unity game, currently developed on Windows with Unity 2022.3.62f3. Release platforms are not specified in the confirmed brief.
+Unity game using Unity 6.7 LTS (6000.7.1f1) and the Universal Render Pipeline. Release platforms are not specified in the confirmed brief.
 
 ## Users and Operating Context
 

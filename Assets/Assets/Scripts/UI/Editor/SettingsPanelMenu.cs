@@ -186,7 +186,7 @@ namespace ProjectNTH.UI.Editor
         {
             var text = Rect(name, parent).gameObject.AddComponent<TextMeshProUGUI>();
             text.font = font; text.fontSize = size; text.text = value; text.color = Ink;
-            text.richText = false; text.raycastTarget = false; text.enableWordWrapping = true;
+            text.richText = false; text.raycastTarget = false; text.textWrappingMode = TextWrappingModes.Normal;
             return text;
         }
         private static Image Image(string name, Transform parent, Color color)

@@ -86,7 +86,7 @@ namespace ProjectNTH.UI.Editor
             headings.offsetMax = new Vector2(-58f, -164f);
             var model = Text("Model Heading", headings, "Model name", font, 72f);
             var creator = Text("Creator Heading", headings, "Creator", font, 72f);
-            model.enableWordWrapping = creator.enableWordWrapping = false;
+            model.textWrappingMode = creator.textWrappingMode = TextWrappingModes.NoWrap;
             Fill(model.rectTransform);
             Fill(creator.rectTransform);
             model.rectTransform.anchorMax = new Vector2(0.63f, 1f);
@@ -176,7 +176,7 @@ namespace ProjectNTH.UI.Editor
             text.text = value;
             text.color = Ink;
             text.alignment = TextAlignmentOptions.TopLeft;
-            text.enableWordWrapping = true;
+            text.textWrappingMode = TextWrappingModes.Normal;
             text.richText = false;
             text.raycastTarget = false;
             text.overflowMode = TextOverflowModes.Overflow;

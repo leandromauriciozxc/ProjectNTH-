@@ -14,7 +14,7 @@ Material:
   m_ValidKeywords: []
   m_InvalidKeywords:
   - _EMISSION
-  m_LightmapFlags: 2
+  m_LightmapFlags: 10
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
@@ -53,6 +53,7 @@ Material:
     m_Floats:
     - _Ambient_Occlusion: 0
     - _Edg: 0.2
+    - _Edg_2: 0.1
     - _Emission: 0
     - _Extra_Noise: 0
     - _Extra_Noise_Density: 5
@@ -66,10 +67,13 @@ Material:
     - _Power: 2.6
     - _QueueControl: 0
     - _QueueOffset: 0
+    - _ScreenSpaceReflectionsContributeTransparent: 1
     - _Smoothness: 0
     - _Texture: 1
+    - _WritesColor: 1
     m_Colors:
     - _Color: {r: 0.5294118, g: 0.8078432, b: 0.9215687, a: 1}
+    - _Direction: {r: 1, g: 0, b: 0, a: 0}
     - _Extra_Noise_Size: {r: 1, g: 1, b: 0, a: 0}
     - _Noise_A_Size: {r: 1, g: 1, b: 0, a: 0}
     - _Noise_B_Size: {r: 1, g: 1, b: 0, a: 0}
@@ -87,4 +91,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  version: 10
+  version: 11

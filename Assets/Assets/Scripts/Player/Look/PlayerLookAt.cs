@@ -1,5 +1,5 @@
 using UnityEngine;
-using Cinemachine;
+using Unity.Cinemachine;
 using UnityEngine.SceneManagement;
 
 public class PlayerLookAt : MonoBehaviour

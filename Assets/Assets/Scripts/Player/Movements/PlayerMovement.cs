@@ -30,6 +30,13 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        if (!controller.enabled)
+        {
+            MoveDirection = Vector3.zero;
+            IsRunning = false;
+            return;
+        }
+
         Move();
         ApplyGravity();
     }

@@ -169,7 +169,7 @@ namespace ProjectNTH.Elevators.Editor
             label.fontSizeMin = 12f;
             label.fontSizeMax = fontSize;
             label.alignment = TextAlignmentOptions.Center;
-            label.enableWordWrapping = false;
+            label.textWrappingMode = TextWrappingModes.NoWrap;
             label.raycastTarget = false;
             label.richText = false;
             label.color = new Color(0.65f, 1f, 0.79f, 1f);

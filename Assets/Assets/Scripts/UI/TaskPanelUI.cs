@@ -471,7 +471,7 @@ namespace ProjectNTH.UI
             var label = NewRect(name, parent, size).gameObject.AddComponent<TextMeshProUGUI>();
             label.font = font != null ? font : TMP_Settings.defaultFontAsset;
             label.alignment = TextAlignmentOptions.MidlineLeft;
-            label.enableWordWrapping = true;
+            label.textWrappingMode = TextWrappingModes.Normal;
             label.overflowMode = TextOverflowModes.Ellipsis;
             label.richText = false;
             label.raycastTarget = false;

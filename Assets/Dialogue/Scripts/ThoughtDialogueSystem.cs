@@ -272,7 +272,7 @@ namespace ProjectNTH.Dialogue
             lineText.fontSize = fontSize;
             lineText.color = textColor;
             lineText.alignment = TextAlignmentOptions.Center;
-            lineText.enableWordWrapping = true;
+            lineText.textWrappingMode = TextWrappingModes.Normal;
             lineText.richText = false;
             lineText.raycastTarget = false;
             lineText.text = string.Empty;
