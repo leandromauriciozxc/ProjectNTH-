@@ -12,6 +12,7 @@
     "com.unity.multiplayer.center": "3.0.0",
     "com.unity.postprocessing": "3.5.4",
     "com.unity.render-pipelines.core": "17.7.0",
+    "com.unity.render-pipelines.high-definition": "17.7.0",
     "com.unity.render-pipelines.universal": "17.7.0",
     "com.unity.render-pipelines.universal-config": "17.7.0",
     "com.unity.shadergraph": "17.7.0",

@@ -4,7 +4,7 @@
 
 ## Platform
 
-Unity game using Unity 6.7 LTS (6000.7.1f1) and the Universal Render Pipeline. Release platforms are not specified in the confirmed brief.
+Unity game using Unity 6.7 LTS (6000.7.1f1) and the High Definition Render Pipeline (HDRP 17.7.0). Release platforms are not specified in the confirmed brief.
 
 ## Users and Operating Context
 
